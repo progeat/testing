@@ -1,21 +1,21 @@
-import { useState } from "react";
-import { AddButton } from "src/components/AddButton";
-import { Input } from "src/components/Input";
-import { validateHeaderMax, validateHeaderMin } from "src/utils/helpers";
-import { useDispatch, useSelector } from "react-redux";
-import { addTask, uncompleteCount } from "src/store/taskSlice";
+import { useState } from 'react';
+import { AddButton } from 'src/components/AddButton';
+import { Input } from 'src/components/Input';
+import { validateHeaderMax, validateHeaderMin } from 'src/utils/helpers';
+import { useDispatch, useSelector } from 'react-redux';
+import { addTask, uncompleteCount } from 'src/store/taskSlice';
 
-import "./styles.css";
+import './styles.css';
 
 export const NewTaskBar = () => {
-  const [value, setValue] = useState("");
+  const [value, setValue] = useState('');
   const dispatch = useDispatch();
   const uncomplete = useSelector(uncompleteCount);
 
   const handleAdd = () => {
     if (validateHeaderMax(value)) {
       dispatch(addTask(value));
-      setValue("");
+      setValue('');
     }
   };
 
