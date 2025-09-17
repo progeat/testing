@@ -1,0 +1,29 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Элемент списка задач снапшот для не выполненной задачи 1`] = `
+<div>
+  <li
+    class="item-wrapper"
+  >
+    <input
+      id="1"
+      type="checkbox"
+    />
+    <label
+      for="1"
+    >
+      Task 1
+    </label>
+    <button
+      class="button button-with-icon"
+      data-alt="Удалить"
+      disabled=""
+    >
+      <img
+        alt="Удалить"
+        src="[object Object]"
+      />
+    </button>
+  </li>
+</div>
+`;
